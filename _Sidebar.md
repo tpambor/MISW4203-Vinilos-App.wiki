@@ -2,6 +2,7 @@
 -----------
 #### Visión del proyecto
 * [User story map](https://miro.com/app/board/uXjVNcsxe8w=/?share_link_id=707953385810)
+* [Historias de usuario](Historias-de-usuario)
 -----------
 #### Arquitectura del sistema
 * General
