@@ -2,7 +2,7 @@
 * [Flujo de trabajo](Flujo-de-trabajo)
 -----------
 #### Visión del proyecto
-* [User story map](https://miro.com/app/board/uXjVNcsxe8w=/?share_link_id=707953385810)
+* [User story map](User-story-map)
 * [Historias de usuario](Historias-de-usuario)
 -----------
 #### Arquitectura del sistema
