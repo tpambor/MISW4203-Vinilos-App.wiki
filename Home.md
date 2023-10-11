@@ -21,3 +21,4 @@
 - División equitativa de trabajo.
 - Las historias de usuario se estimarán por puntos de historia, siguiendo la metodología de planning poker con escala de Fibonacci.
 - Retrospectiva con metodología de estrella de mar.
+- [Flujo de trabajo](Flujo-de-trabajo)
