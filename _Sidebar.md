@@ -2,7 +2,6 @@
 * [Flujo de trabajo](Flujo-de-trabajo)
 -----------
 #### Visión del proyecto
-* [User story map](User-story-map)
 * [Historias de usuario](Historias-de-usuario)
 -----------
 #### Arquitectura del sistema
