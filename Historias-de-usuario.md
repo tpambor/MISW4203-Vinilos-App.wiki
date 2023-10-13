@@ -15,3 +15,5 @@
 | [HU13](HU13) | Crear premios | **Como** coleccionista **quiero** crear nuevos premios **para** poder asociarlos a los artistas |                 | | |
 | [HU14](HU14) | Agregar un premio a un artista | **Como** coleccionista **quiero** agregar un premio a un artista **para** actualizar su información |                 | | |
 | [HU15](HU15) | Agregar un álbum a un artista | **Como** coleccionista **quiero** agregar un álbum a un artista **para** actualizar su información |                 | | |
+
+[![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/2ee0cc7e-da64-4c94-b520-f733d1506263)](https://miro.com/app/board/uXjVNcsxe8w=/?share_link_id=16259713107)
