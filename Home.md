@@ -7,6 +7,8 @@
 | Laura Daniela | Molina Villar    | ld.molina11@uniandes.edu.co | Molvilada         | 
 | Tim Ulf       | Pambor           | t.pambor@uniandes.edu.co    | tpambor           | 
 
+[Contrato](https://uniandes-my.sharepoint.com/:w:/g/personal/ld_molina11_uniandes_edu_co/ESsUp7NufMpJtj-Xcy38zg8BaNRWKp6CnMlqkDXPJ14EVA)
+
 ### Acuerdos
 1. Comunicación por Slack, y reuniones por Slack o meet.
 2. Avisar con una hora de anterioridad en caso de no poder presentarse a una reunión pactada.
