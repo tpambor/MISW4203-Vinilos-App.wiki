@@ -3,6 +3,7 @@
 -----------
 #### Visión del proyecto
 * [Historias de usuario](Historias-de-usuario)
+* [Prototipo interactivo](https://www.figma.com/proto/ZiJBKpPPFFuuHxkPBQM245/Vinilos-Android-App)
 -----------
 #### Arquitectura del sistema
 * General
