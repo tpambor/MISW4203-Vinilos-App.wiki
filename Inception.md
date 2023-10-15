@@ -6,5 +6,9 @@
 ### Reunión - Planeación
 [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EefvRmFszD5JprlF6s9YY6IB_W56b1z_VVOlGjWmu8KKpw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=nWMsNZ)
 
+### Backlog
+
+[Backlog](https://github.com/users/tpambor/projects/4)
+
 ### Documentación del API REST del backend
 https://www.postman.com/tpambor/workspace/vinilos/overview
