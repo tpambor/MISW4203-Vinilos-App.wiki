@@ -16,5 +16,14 @@
 | [HU14](HU14) | Agregar un premio a un artista | **Como** coleccionista **quiero** agregar un premio a un artista **para** actualizar su información |                 | | |
 | [HU15](HU15) | Agregar un álbum a un artista | **Como** coleccionista **quiero** agregar un álbum a un artista **para** actualizar su información |                 | | |
 
+### Actividades
+* [Crear modelo artista Álbumes ](https://github.com/users/tpambor/projects/4?pane=issue&itemId=41277683)
+* [Crear interfaz gráfica](https://github.com/users/tpambor/projects/4?pane=issue&itemId=41143520)
+* [Consultar API REST para obtener álbumes ](https://github.com/users/tpambor/projects/4?pane=issue&itemId=41143550)
+* [Pruebas unitarias](https://github.com/users/tpambor/projects/4?pane=issue&itemId=41387868)
+* [Pruebas e2e](https://github.com/users/tpambor/projects/4?pane=issue&itemId=41387868)
+* [Pruebas compatibilidad](https://github.com/users/tpambor/projects/4?pane=issue&itemId=41394174)
+* [Actualización documentos arquitectura](https://github.com/users/tpambor/projects/4?pane=issue&itemId=41394207)
+
 ### User Story map
 [![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/cc9238cb-0bcd-49ae-96f7-20fd01a154af)](https://miro.com/app/board/uXjVNcsxe8w=/?share_link_id=16259713107)
