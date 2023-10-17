@@ -11,4 +11,4 @@
 [Backlog](https://github.com/users/tpambor/projects/4)
 
 ### Documentación del API REST del backend
-https://www.postman.com/tpambor/workspace/vinilos/overview
+https://www.postman.com/bold-flare-296231/workspace/vinilos/overview
