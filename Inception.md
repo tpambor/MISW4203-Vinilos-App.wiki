@@ -4,7 +4,7 @@
 [Contrato](https://uniandes-my.sharepoint.com/:w:/g/personal/ld_molina11_uniandes_edu_co/ESsUp7NufMpJtj-Xcy38zg8BaNRWKp6CnMlqkDXPJ14EVA)
 
 ### Reunión - Planeación
-[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EefvRmFszD5JprlF6s9YY6IB_W56b1z_VVOlGjWmu8KKpw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=nWMsNZ)
+[Video](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/ERRlsYlvA_5ClHBf33NurS4BoIelwIgDVMNGu4Z6WPLYDA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=U9Qkb9)
 
 ### Backlog
 
