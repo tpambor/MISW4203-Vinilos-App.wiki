@@ -14,7 +14,7 @@
 | [HU12](HU12) | Agregar músicos a una banda | **Como** coleccionista **quiero** agregar músicos a una banda **para** actualizar su información | Tim | | |
 | [HU13](HU13) | Crear premios | **Como** coleccionista **quiero** crear nuevos premios **para** poder asociarlos a los artistas |                 | | |
 | [HU14](HU14) | Agregar un premio a un artista | **Como** coleccionista **quiero** agregar un premio a un artista **para** actualizar su información |                 | | |
-| [HU15](HU15) | Agregar un álbum a un artista | **Como** coleccionista **quiero** agregar un álbum a un artista **para** actualizar su información |                 | | |
+| [HU15](HU15) | Agregar un álbum a un artista | **Como** coleccionista **quiero** agregar un álbum a un artista **para** actualizar su información | Tim | | |
 
 ### Actividades
 * [Crear modelo artista Álbumes ](https://github.com/users/tpambor/projects/4?pane=issue&itemId=41277683)
