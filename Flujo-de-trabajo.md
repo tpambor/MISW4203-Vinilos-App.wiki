@@ -17,7 +17,7 @@
 
 ## Flujo
 
-![image](https://github.com/MISW-4201-ProcesosDesarrolloAgil/MISW4201-202314-Backend-Grupo07/assets/1379478/c9cc1faa-7fd1-4661-bb32-d586897d0561)
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/83b3cc24-2c4c-4c82-be69-cdd8e5f1c3e8)
 
 ## Ambientes de desarrollo
 
