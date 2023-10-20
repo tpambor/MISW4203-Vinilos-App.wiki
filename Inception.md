@@ -12,5 +12,8 @@
 
 [Backlog](https://github.com/users/tpambor/projects/4)
 
+### Prototipo navegable
+[Prototipo en Figma](https://www.figma.com/proto/ZiJBKpPPFFuuHxkPBQM245/Vinilos-Android-App)
+
 ### Documentación del API REST del backend
 https://www.postman.com/bold-flare-296231/workspace/vinilos/overview
