@@ -16,7 +16,7 @@
 | [HU14](HU14) | Agregar un premio a un artista | **Como** coleccionista **quiero** agregar un premio a un artista **para** actualizar su información |                 | | |
 | [HU15](HU15) | Agregar un álbum a un artista | **Como** coleccionista **quiero** agregar un álbum a un artista **para** actualizar su información | Tim | | |
 
-[**Prototipo interactivo**](https://www.figma.com/proto/ZiJBKpPPFFuuHxkPBQM245/Vinilos-Android-App)
+
 
 ### User Story map
 [![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/cc9238cb-0bcd-49ae-96f7-20fd01a154af)](https://miro.com/app/board/uXjVNcsxe8w=/?share_link_id=16259713107)
@@ -24,3 +24,5 @@
 ### Visión general de la aplicación
 [![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/eecead5b-daeb-4fcf-984b-aed3408f215e)](https://www.figma.com/proto/ZiJBKpPPFFuuHxkPBQM245/Vinilos-Android-App)
 
+### Prototipo interactivo
+[**Prototipo interactivo**](https://www.figma.com/proto/ZiJBKpPPFFuuHxkPBQM245/Vinilos-Android-App)
