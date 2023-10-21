@@ -11,10 +11,10 @@
 | [HU09](HU09) | Comentar un álbum | **Como** coleccionista **quiero** comentar un álbum **para** dar a conocer mi opinión | Tim                | 2 | |
 | [HU10](HU10) | Agregar artistas favoritos | **Como** coleccionista **quiero** agregar mis artistas favoritos **para** que los demás usuarios conozcan mis gustos musicales | Tim | 3 | |
 | [HU11](HU11) | Agregar álbum a coleccionista | **Como** coleccionista **quiero** agregar un álbum **para** poder venderlo o intercambiarlo |                 | | |
-| [HU12](HU12) | Agregar músicos a una banda | **Como** coleccionista **quiero** agregar músicos a una banda **para** actualizar su información | Tim | | |
+| [HU12](HU12) | Agregar músicos a una banda | **Como** coleccionista **quiero** agregar músicos a una banda **para** actualizar su información | Tim | 2 | |
 | [HU13](HU13) | Crear premios | **Como** coleccionista **quiero** crear nuevos premios **para** poder asociarlos a los artistas |                 | | |
 | [HU14](HU14) | Agregar un premio a un artista | **Como** coleccionista **quiero** agregar un premio a un artista **para** actualizar su información |                 | | |
-| [HU15](HU15) | Agregar un álbum a un artista | **Como** coleccionista **quiero** agregar un álbum a un artista **para** actualizar su información | Tim | | |
+| [HU15](HU15) | Agregar un álbum a un artista | **Como** coleccionista **quiero** agregar un álbum a un artista **para** actualizar su información | Tim | 2 | |
 
 
 
