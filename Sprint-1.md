@@ -17,3 +17,6 @@
 
 ### Documento de estrategia de pruebas
 [Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ramirezr2_uniandes_edu_co/Ebz-pLp9udVMily4aR5SZIsBmtBXtTvaHP9wlgwtBoZTng?e=X3hAva)
+
+### Escenarios de prueba
+[Escenarios](https://uniandes-my.sharepoint.com/:x:/g/personal/c_ramirezr2_uniandes_edu_co/Ec8L9_35zPhKhrfNkV2V1s0BMHqoAU54QLcuOIvonBsKNA?e=ReG2Ex)
