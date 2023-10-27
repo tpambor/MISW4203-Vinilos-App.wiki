@@ -16,4 +16,4 @@
 [Carpeta de archivos](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ramirezr2_uniandes_edu_co/EofOgcL89M5GkNoDFq1zjnUBc0yDDC0CK6cnoFrSiVhUpw?e=Ow7fnP)
 
 ### Documento de estrategia de pruebas
-[Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ramirezr2_uniandes_edu_co/Ebz-pLp9udVMily4aR5SZIsBizKJza2SeGFz-PSsW7bMqA?e=aKnkd9)
+[Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ramirezr2_uniandes_edu_co/Ebz-pLp9udVMily4aR5SZIsBmtBXtTvaHP9wlgwtBoZTng?e=X3hAva)
