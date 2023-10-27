@@ -5,7 +5,7 @@
 ### Diagrama de contexto
 ![Vinilos - Contexto](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/9b0f58ad-f6bf-49a9-841a-125d58821a46)
 
-### Diagrama de comp
+### Diagrama de componentes
 ![Vinilos - Clases](https://github.com/tpambor/MISW4203-Vinilos-App/assets/124003683/0c32c494-c71a-4df4-b827-cb55da90f00c)
 ### Diagrama de clases
 ![Vinilos - Clases](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/4bc15c8d-c6f1-4efc-8b29-a847103835e0)
