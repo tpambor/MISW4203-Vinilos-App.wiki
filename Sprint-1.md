@@ -1,6 +1,11 @@
 ### Reunión
 [Bitácora de la reunión](https://uniandes-my.sharepoint.com/personal/ld_molina11_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={630623f5-3d21-4794-99c1-95724c070159})
 
+## Desarrollo de *HU01 - Consultar catálogo de álbumes*
+Esta historia de usuario se decidió desarrollar bajo la modalidad de *Mob Programming*. A continuación, se muestran las evidencias del desarrollo en equipo.
+* Sesión 1
+* sesión 2
+
 ## Arquitectura de la aplicación
 ### Diagrama de contexto
 ![Vinilos - Contexto](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/9b0f58ad-f6bf-49a9-841a-125d58821a46)
