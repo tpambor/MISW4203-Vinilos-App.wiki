@@ -4,3 +4,6 @@
 ### Diagrama de clases
 
 ### Diagrama de paquetes
+
+## Estrategia de Pruebas
+[Carpeta de archivos](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ramirezr2_uniandes_edu_co/EofOgcL89M5GkNoDFq1zjnUBc0yDDC0CK6cnoFrSiVhUpw?e=Ow7fnP)
