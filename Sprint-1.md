@@ -1,3 +1,6 @@
+### Reunión
+[Bitácora de la reunión](https://uniandes-my.sharepoint.com/personal/ld_molina11_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={630623f5-3d21-4794-99c1-95724c070159})
+
 ## Arquitectura de la aplicación
 ### Diagrama de componentes
 ![Vinilos - Clases](https://github.com/tpambor/MISW4203-Vinilos-App/assets/124003683/0c32c494-c71a-4df4-b827-cb55da90f00c)
