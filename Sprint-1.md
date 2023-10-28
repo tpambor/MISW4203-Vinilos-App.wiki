@@ -16,6 +16,7 @@ Esta historia de usuario se decidió desarrollar bajo la modalidad de *Mob Progr
 ![Vinilos - Clases](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/4bc15c8d-c6f1-4efc-8b29-a847103835e0)
 
 ### Diagrama de paquetes
+![Vinilos - paquetes](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/15368adb-ad78-4f9e-9608-f0b24f5c193c)
 
 ## Estrategia de Pruebas
 [Carpeta de archivos](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ramirezr2_uniandes_edu_co/EofOgcL89M5GkNoDFq1zjnUBc0yDDC0CK6cnoFrSiVhUpw?e=Ow7fnP)
