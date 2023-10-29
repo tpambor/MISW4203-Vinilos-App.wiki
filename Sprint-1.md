@@ -8,8 +8,8 @@ https://miro.com/app/board/uXjVMmxAIB4=/?share_link_id=902758353666
 
 ## Desarrollo de *HU01 - Consultar catálogo de álbumes*
 Esta historia de usuario se decidió desarrollar bajo la modalidad de *Mob Programming*. A continuación, se muestran las evidencias del desarrollo en equipo.
-* Sesión 1
-* sesión 2
+* [Sesión 1](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EXof5GFhffJBvv_rc-hW3lMB2dwZZOK7YRLiwdiQCGFzcQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=VumYus)
+* [Sesión 2](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EaQuC_ZjXyZJjjXeAPaRiE4BSAfyJ0N4ZhDz6flFw8b1BQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=NEzu5I)
 
 ## Arquitectura de la aplicación
 ### Diagrama de contexto
