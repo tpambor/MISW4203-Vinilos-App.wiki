@@ -2,6 +2,8 @@
 [Bitácora de la reunión](https://uniandes-my.sharepoint.com/personal/ld_molina11_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={630623f5-3d21-4794-99c1-95724c070159})
 
 ## Retrospectiva Inception
+https://miro.com/app/board/uXjVMmxAIB4=/?share_link_id=902758353666
+
 [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EdnNRNvUnb9Mt96Gt_h-3m4BxmjodQWA5GZggnQBKrIv3w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Sj5eQc)
 
 ## Desarrollo de *HU01 - Consultar catálogo de álbumes*
