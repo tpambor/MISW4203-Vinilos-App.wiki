@@ -1,5 +1,5 @@
 ## Reunión
-[Bitácora de la reunión](https://uniandes-my.sharepoint.com/personal/ld_molina11_uniandes_edu_co/_layouts/15/doc.aspx?sourcedoc={630623f5-3d21-4794-99c1-95724c070159})
+[Bitácora de la reunión](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/ET1D7UgSFwpFimEeL2N_gCcBzKwuvM-bNiXDLgHIxhwJTQ?e=BeJKnd})
 
 ## Retrospectiva Inception
 https://miro.com/app/board/uXjVMmxAIB4=/?share_link_id=902758353666
