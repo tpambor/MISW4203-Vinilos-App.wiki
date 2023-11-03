@@ -15,7 +15,7 @@ Esta historia de usuario se decidió desarrollar bajo la modalidad de *Mob Progr
 * [Sesión 2](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EaQuC_ZjXyZJjjXeAPaRiE4BSAfyJ0N4ZhDz6flFw8b1BQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=NEzu5I)
 
 ## Arquitectura de la aplicación
-![Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
+[Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
 
 
 
