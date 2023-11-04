@@ -22,7 +22,7 @@ Esta historia de usuario se decidió desarrollar bajo la modalidad de *Mob Progr
 [Carpeta de archivos](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ramirezr2_uniandes_edu_co/EofOgcL89M5GkNoDFq1zjnUBc0yDDC0CK6cnoFrSiVhUpw?e=Ow7fnP)
 
 ### Documento de estrategia de pruebas
-[Documento](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ramirezr2_uniandes_edu_co/Ebz-pLp9udVMily4aR5SZIsBmtBXtTvaHP9wlgwtBoZTng?e=X3hAva)
+[Documento](https://github.com/tpambor/MISW4203-Vinilos-App/files/13256905/EstrategiaPruebas.pdf)
 
 ### Escenarios de prueba
 [Escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Pruebas-Manuales)
