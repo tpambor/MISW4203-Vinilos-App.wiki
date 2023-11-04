@@ -8,7 +8,14 @@
 #### Iteraciones
 * [Inception](Inception)
 * [Sprint 1](Sprint-1)
-   * d
+   * [Bitácora de la reunión](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/ET1D7UgSFwpFimEeL2N_gCcBzKwuvM-bNiXDLgHIxhwJTQ?e=BeJKnd%7D)
+   * Retrospectiva Iteración 1
+      * [Miro](https://miro.com/app/board/uXjVNXRXfsw=/?share_link_id=176395208277)
+      * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EdnNRNvUnb9Mt96Gt_h-3m4BxmjodQWA5GZggnQBKrIv3w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Sj5eQc)
+   * [Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
+   * [Estrategia de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13256905/EstrategiaPruebas.pdf)
+   * [Escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Pruebas-Manuales)
+   * [Primera Versión](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint1-Avance)
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
 
