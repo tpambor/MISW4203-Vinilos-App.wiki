@@ -24,5 +24,5 @@ Esta historia de usuario se decidió desarrollar bajo la modalidad de *Mob Progr
 ### Documento de estrategia de pruebas
 [Documento](https://github.com/tpambor/MISW4203-Vinilos-App/files/13256905/EstrategiaPruebas.pdf)
 
-### Escenarios de prueba
+### Resultado Inventario de prueba
 [Escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Pruebas-Manuales)
