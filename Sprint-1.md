@@ -21,8 +21,8 @@ Esta historia de usuario se decidió desarrollar bajo la modalidad de *Mob Progr
 ## Estrategia de Pruebas
 [Carpeta de archivos](https://uniandes-my.sharepoint.com/:f:/g/personal/c_ramirezr2_uniandes_edu_co/EofOgcL89M5GkNoDFq1zjnUBc0yDDC0CK6cnoFrSiVhUpw?e=Ow7fnP)
 
-### Documento de estrategia de pruebas
-[Documento](https://github.com/tpambor/MISW4203-Vinilos-App/files/13256905/EstrategiaPruebas.pdf)
+## Documento de estrategia de pruebas
+[Estrategia plan Pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13260122/EstrategiaPruebas.6.pdf)
 
 ### Resultado Inventario de prueba
 [Escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Pruebas-Manuales)
