@@ -15,7 +15,7 @@
       * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EdnNRNvUnb9Mt96Gt_h-3m4BxmjodQWA5GZggnQBKrIv3w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Sj5eQc)
    * [Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
    * [Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
-       * [Estrategia de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13261144/EstrategiaPruebas.11.pdf))
+       * [Estrategia de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13261144/EstrategiaPruebas.11.pdf)
        * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
    * [Primera Versión](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint1-Avance)
 * [Sprint 2](Sprint-2)
