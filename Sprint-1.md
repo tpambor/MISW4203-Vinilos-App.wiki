@@ -1,4 +1,4 @@
-## Reunión de planeación
+## Reunión de planeación planning
 [Bitácora de la reunión planning](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/ET1D7UgSFwpFimEeL2N_gCcBzKwuvM-bNiXDLgHIxhwJTQ?e=BeJKnd})
 
 ## Retrospectiva Inception
