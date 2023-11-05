@@ -15,7 +15,7 @@
    * [Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
    * [Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
        * [Estrategia de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13256905/EstrategiaPruebas.pdf)
-       * [Escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Pruebas-Manuales)
+       * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
    * [Primera Versión](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint1-Avance)
 * [Sprint 2](Sprint-2)
 * [Sprint 3](Sprint-3)
