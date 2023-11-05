@@ -9,8 +9,8 @@ https://miro.com/app/board/uXjVNXRXfsw=/?share_link_id=176395208277
 
 [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EdnNRNvUnb9Mt96Gt_h-3m4BxmjodQWA5GZggnQBKrIv3w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Sj5eQc)
 
-## apk
-[Link descarga APK](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint1-Avance)
+## APK
+[Link descarga APK](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint1)
 
 ## Desarrollo de *HU01 - Consultar catálogo de álbumes*
 Esta historia de usuario se decidió desarrollar bajo la modalidad de *Mob Programming*. A continuación, se muestran las evidencias del desarrollo en equipo.
