@@ -22,4 +22,4 @@ Esta historia de usuario se decidió desarrollar bajo la modalidad de *Mob Progr
 [Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
 
 ### Resultado Inventario de prueba
-[Escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Pruebas-Manuales-y-E2E)
+[Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
