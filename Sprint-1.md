@@ -19,7 +19,7 @@ Esta historia de usuario se decidió desarrollar bajo la modalidad de *Mob Progr
 [Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App) 
 
 ## Estrategia de Pruebas
-[Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/plan-pruebas-sprint-1)
+[Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
 
 ### Resultado Inventario de prueba
 [Escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Pruebas-Manuales-y-E2E)
