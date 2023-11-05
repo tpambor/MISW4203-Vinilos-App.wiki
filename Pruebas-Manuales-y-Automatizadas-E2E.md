@@ -1,9 +1,8 @@
-Id Prueba | Funcionalidad | Descripción | Tipo de Prueba | Tipo de prueba | Link incidencia
+Id Prueba | Funcionalidad | Descripción | Descripción Prueba | Tipo de prueba | Link incidencia
 -- | -- | -- | -- | -- | --
 P001 | Ver el listado de álbumes - HU01 | Ver listado de albumes en la aplicación obtenidos desde la API | Que se muestre el listado de álbumes en pantalla, a manera de mosaico, mostrando el nombre y la portada del album | Manual, sin Internet | https://github.com/tpambor/MISW4203-Vinilos-App/issues/100
 P002 | Consultar el listado de artistas	- HU03 | Ver listado de los artistas de la aplicación obtenidos desde la API | La app debe mostrar el listado de artistas en la pantalla, mostrando fotografía + nombre artístico | Manual, sin Internet | https://github.com/tpambor/MISW4203-Vinilos-App/issues/101
 P003 | Consultar listado de coleccionistas	- HU05 | Ver listado de los coleccionistas de la aplicación obtenidos desde la API | La app debe mostrar el listado de coleccionistas en la pantalla, mostrando el  nombre y nombres de sus artistas favoritos. | Manual, sin Internet | https://github.com/tpambor/MISW4203-Vinilos-App/issues/102
-  |   |   |   |   |  
-P001 | Ver el listado de álbumes - HU01 | Ver listado de albumes en la aplicación obtenidos desde la API | Que se muestre el listado de álbumes en pantalla, a manera de mosaico, mostrando el nombre y la portada del album | E2E |  
-P002 | Consultar el listado de artistas	- HU03 | Ver listado de los artistas de la aplicación obtenidos desde la API | La app debe mostrar el listado de artistas en la pantalla, mostrando fotografía + nombre artístico | E2E |  
-P003 | Consultar listado de coleccionistas	- HU05 | Ver listado de los coleccionistas de la aplicación obtenidos desde la API | La app debe mostrar el listado de coleccionistas en la pantalla, mostrando el  nombre y nombres de sus artistas favoritos. | E2E |  
+P004 | Ver el listado de álbumes - HU01 | Ver listado de albumes en la aplicación obtenidos desde la API | Que se muestre el listado de álbumes en pantalla, a manera de mosaico, mostrando el nombre y la portada del album | Automatizada |  
+P005 | Consultar el listado de artistas	- HU03 | Ver listado de los artistas de la aplicación obtenidos desde la API | La app debe mostrar el listado de artistas en la pantalla, mostrando fotografía + nombre artístico | Automatizada |  
+P006 | Consultar listado de coleccionistas	- HU05 | Ver listado de los coleccionistas de la aplicación obtenidos desde la API | La app debe mostrar el listado de coleccionistas en la pantalla, mostrando el  nombre y nombres de sus artistas favoritos. | Automatizada |  
