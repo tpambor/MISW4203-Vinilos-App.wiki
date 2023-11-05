@@ -1,5 +1,5 @@
 ## Reunión de planeación
-[Bitácora de la reunión](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/ET1D7UgSFwpFimEeL2N_gCcBzKwuvM-bNiXDLgHIxhwJTQ?e=BeJKnd})
+[Bitácora de la reunión planning](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/ET1D7UgSFwpFimEeL2N_gCcBzKwuvM-bNiXDLgHIxhwJTQ?e=BeJKnd})
 
 ## Retrospectiva Inception
 https://miro.com/app/board/uXjVNXRXfsw=/?share_link_id=176395208277
