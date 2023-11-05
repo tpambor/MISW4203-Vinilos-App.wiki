@@ -10,7 +10,7 @@
 * [Sprint 1](Sprint-1)
    * [Planning - 23 de octubre](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/ET1D7UgSFwpFimEeL2N_gCcBzKwuvM-bNiXDLgHIxhwJTQ?e=BeJKnd%7D)
    * [Reunión - 30 de octubre](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/EctOu7EUYH5Iox7X1kiJQ0cBAeMtvWizwYNpauzUVDiv5Q?e=ZAQSdi)
-   * Retrospectiva Iteración 1
+   * Retrospectiva Inception
       * [Miro](https://miro.com/app/board/uXjVNXRXfsw=/?share_link_id=176395208277)
       * [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EdnNRNvUnb9Mt96Gt_h-3m4BxmjodQWA5GZggnQBKrIv3w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=Sj5eQc)
    * [Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
