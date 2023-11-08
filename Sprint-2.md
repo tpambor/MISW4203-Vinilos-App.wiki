@@ -11,3 +11,8 @@ Para garantizar una planificación más rigurosa, el equipo acordó no agregar t
 
 ### Retrospectiva Starfish
 [Tablero MIRO](https://miro.com/app/board/uXjVNSTH688=/?share_link_id=336967323859)
+VIDEO
+
+### Burndown Chart
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/124003683/bf71f5fb-1bf7-4e5e-b18a-f8587880746c)
+
