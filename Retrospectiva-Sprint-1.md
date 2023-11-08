@@ -8,7 +8,7 @@ El reconocimiento y aliento a la disposición de los miembros para colaborar se 
 Para garantizar una planificación más rigurosa, el equipo acordó no agregar tareas adicionales sobre la marcha y realizar pruebas manuales tan pronto como se haga entrega de una Historia de Usuario, en lugar de postergar todas las pruebas hasta el final. 
 
 ## Retrospectiva Starfish
-[Tablero MIRO](https://miro.com/app/board/uXjVNSTH688=/?share_link_id=336967323859). 
+[Tablero MIRO](https://miro.com/app/board/uXjVNSTH688=/?share_link_id=336967323859)  
 [VIDEO](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EdlFNTqs3BRPvpUd3yfRpnMBIytrKdVh7arG2qqlGNRI_g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=X2PtfY)
 
 ## Burndown Chart
