@@ -9,7 +9,7 @@ Para garantizar una planificación más rigurosa, el equipo acordó no agregar t
 
 ## Retrospectiva Starfish
 [Tablero MIRO](https://miro.com/app/board/uXjVNSTH688=/?share_link_id=336967323859)
-VIDEO
+[VIDEO](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EdlFNTqs3BRPvpUd3yfRpnMBIytrKdVh7arG2qqlGNRI_g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=X2PtfY)
 
 ## Burndown Chart
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/124003683/bf71f5fb-1bf7-4e5e-b18a-f8587880746c)
