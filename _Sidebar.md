@@ -19,7 +19,7 @@
        * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
    * [Primera Versión](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint1-Avance)
 * [Sprint 2](Sprint-2)
-   * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1
+   * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 * [Sprint 3](Sprint-3)
 
 -----------
