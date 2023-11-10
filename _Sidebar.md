@@ -24,7 +24,7 @@
    * [Historias de usuario](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-2)
    * [Burndown chart](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Burndown-chart-Sprint-2)
    * [Plan de pruebas](https://uniandes-my.sharepoint.com/:w:/r/personal/c_ramirezr2_uniandes_edu_co/_layouts/15/Doc.aspx?sourcedoc=%7BBAA4FEBC-B97D-4CD5-8A5C-B8691E52648B%7D&file=EstrategiaPruebas.docx&action=default&mobileredirect=true&DefaultItemOpen=1)
-       * [Estrategia de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13261235/EstrategiaPruebas.pdf)
+       * [Estrategia de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ramirezr2_uniandes_edu_co/Ebz-pLp9udVMily4aR5SZIsBmtBXtTvaHP9wlgwtBoZTng)
    * [Retrospectiva]()
 * [Sprint 3](Sprint-3)
 
