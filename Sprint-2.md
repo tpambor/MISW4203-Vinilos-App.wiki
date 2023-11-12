@@ -6,8 +6,7 @@
 * Reunión 13 de noviembre ...
 
 ## Micro-optimizaciones realizadas
-- 1
-- 2
+[Micro-optimizaciones Sprint 2](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Micro%E2%80%90optimizaciones-Sprint-2)
 
 ## Historias de Usuario 
 * [Historias](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-2)
