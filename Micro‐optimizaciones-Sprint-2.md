@@ -40,6 +40,7 @@ Sonarcube
 
 ## Después
 ### Sonarqube
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/bc5ad222-1a78-4f97-9062-bfdded3264d9)
 
 ### Android Lint
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/bb36bfc3-619f-439b-aac6-b99c2fa698b8)
