@@ -12,8 +12,9 @@
 
 ## Historias de Usuario 
 * [Historias](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-2)
+
 ## Arquitectura de la aplicación
-...
+[Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
 
 ## Estrategia de pruebas
 * [Plan de pruebas](https://uniandes-my.sharepoint.com/:w:/g/personal/c_ramirezr2_uniandes_edu_co/Ebz-pLp9udVMily4aR5SZIsBmtBXtTvaHP9wlgwtBoZTng)
