@@ -8,6 +8,8 @@
 ## Micro-optimizaciones realizadas
 [Micro-optimizaciones Sprint 2](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Micro%E2%80%90optimizaciones-Sprint-2)
 
+## Reporte perfilamiento
+
 ## Historias de Usuario 
 * [Historias](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-2)
 ## Arquitectura de la aplicación
