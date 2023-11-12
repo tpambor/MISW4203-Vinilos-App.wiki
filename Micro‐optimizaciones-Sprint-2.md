@@ -1,4 +1,5 @@
-### [Sonarqube](https://sonarcloud.io/summary/overall?id=tpambor_MISW4203-Vinilos-App)
+### Sonarqube
+[Enlace a Sonarqube](https://sonarcloud.io/summary/overall?id=tpambor_MISW4203-Vinilos-App)
 
 ### Pull Requests
 #### https://github.com/tpambor/MISW4203-Vinilos-App/pull/115
