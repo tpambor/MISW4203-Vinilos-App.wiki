@@ -11,10 +11,10 @@
 ## Reporte perfilamiento
 
 ## Historias de Usuario 
-* [Historias](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-2)
+[Historias](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-2)
 
 ## Arquitectura de la aplicación
 [Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
 
 ## Estrategia de pruebas
-* [Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13329530/EstrategiaPruebasVinilos.pdf)
+[Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13329530/EstrategiaPruebasVinilos.pdf)
