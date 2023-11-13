@@ -17,4 +17,4 @@
 [Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
 
 ## Estrategia de pruebas
-[Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13329530/EstrategiaPruebasVinilos.pdf)
+[Estrategia de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13329530/EstrategiaPruebasVinilos.pdf)
