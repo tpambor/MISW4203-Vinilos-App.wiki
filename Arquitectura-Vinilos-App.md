@@ -4,7 +4,8 @@
 
 
 ### Diagrama de componentes
-![Vinilos - Componentes](https://github.com/tpambor/MISW4203-Vinilos-App/assets/124003683/ea01f794-0aa7-48a6-b1c3-64baf059febe)
+![Vinilos - Componentes actualizado](https://github.com/tpambor/MISW4203-Vinilos-App/assets/124003683/cf5963f7-f79b-4e8f-bd2d-5aaedc9fcc80)
+
 
 
 ### Diagrama de clases
