@@ -1,4 +1,4 @@
-## Análisis de resultados  Monkey Testing - Automaticas FireBase
+## Análisis de resultados  Pruebas exploratorias automatizadas FireBase
 
 Los resultados de Firebase de Google proporcionan una visión detallada de diversos aspectos, incluyendo la usabilidad y el rendimiento de la aplicación. En términos de usabilidad, las etiquetas de contenido permiten a los desarrolladores categorizar y analizar la interacción de los usuarios con diferentes secciones de la aplicación, facilitando la comprensión de la preferencia y comportamiento del usuario. Además, la evaluación del contraste con 3 puntos a mejorar indica la necesidad de mejorar la accesibilidad para garantizar que la interfaz de usuario sea clara y comprensible para todos los usuarios.
 
