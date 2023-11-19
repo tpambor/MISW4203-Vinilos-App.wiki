@@ -3,7 +3,7 @@
 
 ## Reuniones del equipo
 * [Planning 6 de noviembre](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/EXVhXhRDiRJCn4LlGq7X9DIBKmu8yvClfrQXKe4wP6WmXg?e=A34mpF)
-* Reunión 13 de noviembre ...
+* [Reunión 13 de noviembre[(https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/EXpbXG6bSzdLhvAlrvskCd4BJ7XZK6mxrgevlm-tXEdm9A?e=EsKdjf)
 
 ## Micro-optimizaciones realizadas
 [Micro-optimizaciones Sprint 2](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Micro%E2%80%90optimizaciones-Sprint-2)
