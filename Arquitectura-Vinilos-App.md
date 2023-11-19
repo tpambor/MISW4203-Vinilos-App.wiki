@@ -12,5 +12,6 @@
 ![Vinilos - Clases](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/4bc15c8d-c6f1-4efc-8b29-a847103835e0)
 
 ### Diagrama de paquetes
-![Vinilos - paquetes](https://github.com/tpambor/MISW4203-Vinilos-App/assets/124003683/f23e16e2-1355-4c88-8b2e-56229e1c6c51)
+![Vinilos - paquetes (1)](https://github.com/tpambor/MISW4203-Vinilos-App/assets/124003683/37b93fc8-6961-48e6-a2b2-dbd6eb099b8b)
+
 
