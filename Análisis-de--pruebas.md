@@ -20,9 +20,8 @@
 ### Accesibilidad
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/0866ba9b-d2a1-4e80-8700-3812f45c8fe9)
 
-* Contraste bajo (2)
-![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/3e1fe3c4-f64d-42af-9cee-13b7127a5292)
+* Contraste bajo (3)
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/35093e46-0005-4bf5-a300-aec6abbba3c4)
 
 * Etiquetas de contenido (4)
-![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/79230fbb-aba7-4010-b894-8035d2f0f868)
-
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/697e6706-00e0-42b0-ae33-7728cde8b12b)
