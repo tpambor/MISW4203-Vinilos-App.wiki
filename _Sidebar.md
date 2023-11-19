@@ -25,9 +25,9 @@
    * [Micro-optimizaciones](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Micro%E2%80%90optimizaciones-Sprint-2)
    * [Historias de usuario](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-2)
    * [Burndown chart](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Burndown-chart-Sprint-2)
-   * [Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
+   * [Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-2)
        * [Estrategia Pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13402381/EstrategiaPruebas.1.2.pdf)
-       * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
+       * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-2)
 * [Sprint 3](Sprint-3)
 
 -----------
