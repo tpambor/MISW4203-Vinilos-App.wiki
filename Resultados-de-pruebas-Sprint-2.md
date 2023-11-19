@@ -19,3 +19,5 @@ Resultados pruebas en dispositivos:
 Prueba/Dispositivo | 5.1 WVGA API 34 Emulador| Galaxi Nexus  | Pixel 3a 
 -- | -- | -- | -- |
 P001 | Exitoso | Exitoso | Exitoso 
+P001 | Exitoso | Exitoso | Exitoso 
+P001 | Exitoso | Exitoso | Exitoso 
