@@ -31,6 +31,7 @@
    * [Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-2)
        * [Estrategia Pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13402381/EstrategiaPruebas.1.2.pdf)
        * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-2)
+   * [Segunda Versión](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint2-Avance)
 * [Sprint 3](Sprint-3)
 
 -----------
