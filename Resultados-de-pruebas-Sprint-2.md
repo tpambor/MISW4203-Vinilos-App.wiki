@@ -14,25 +14,29 @@ P010 | Consultar listado de álbumes - HU01 | Ver listado de artistas favoritas 
 P011 | Consultar el listado de artistas, Músicos - HU03 | Ver listado de los músicos de la aplicación obtenidos desde la API | La app debe mostrar el listado de músicos en la pantalla, mostrando fotografía + nombre artístico. En caso de ser un usuario Coleccionista, debe poder ver el botón para agregar un músico a favoritos, en caso de ser un usuario Visitante, no debe ver dicho botón. | Automatizada | 
 P012 | Consultar el listado de artistas, Bandas - HU03 | Ver listado de las bandas de la aplicación obtenidos desde la API | La app debe mostrar el listado de bandas en la pantalla, mostrando fotografía + nombre artístico. En caso de ser un usuario Coleccionista, debe poder ver el botón para agregar una banda a favoritos, en caso de ser un usuario Visitante, no debe ver dicho botón. | Automatizada | 
 P013 | Consultar listado de coleccionistas - HU05 | Ver listado de los coleccionistas de la aplicación obtenidos desde la API | La app debe mostrar el listado de coleccionistas en la pantalla, mostrando el  nombre del coleccionista y nombres de sus artistas favoritos. Esto tanto para un usuario Visitante, como un Coleccionista, además, si es un usuario Coleccionista, el primer coleccionista que debe aparecer debe ser el mismo.  | Automatizada |
-P0014 | Consultar detalle de álbumes - HU02 | Ver detalle de un album en la aplicación | Si hay álbumes guardados previamente en la base de datos local, se debe mostrar el detalle de álbum en pantalla mostrando los datos de este.  | Manual | Correcto| 
-P0015 | Consultar detalle de un artista- HU04 | Ver detalle de un artistaen la aplicación | Si hay artista guardados previamente en la base de datos local, se debe mostrar el detalle del artista en pantalla mostrando los datos de este.  | Manual | Correcto| 
+P0014 | Consultar detalle de álbumes - HU02 | Ver detalle de un álbum en la aplicación | Si hay álbumes guardados previamente en la base de datos local, se debe mostrar el detalle de álbum en pantalla mostrando los datos de este.  | Manual | Correcto| 
+P0015 | Consultar detalle de un artista- HU04 | Ver detalle de un artista en la aplicación | Si hay artista guardados previamente en la base de datos local, se debe mostrar el detalle del artista en pantalla mostrando los datos de este.  | Manual | Correcto| 
+P0016 | Consultar detalle de un álbum - HU02 | Ver detalle de un álbum la aplicación | Si hay álbumes guardados previamente en la base de datos local, se debe mostrar el detalle del álbum en pantalla mostrando los datos de este.  | prueba exploratoria automatizada Firebase Testlab  | Correcto 
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/99362b22-0dd8-47d5-aaf2-4e02b0303b8a)
+| 
 
 Resultados pruebas en dispositivos:
 
-Prueba/Dispositivo | 5.1 WVGA API 34 Emulador| Galaxi Nexus  | Pixel 3a 
+Prueba/Dispositivo | 5.1 WVGA API 34 Emulador| Galaxi Nexus  | Pixel 3a | Pixel 5
 -- | -- | -- | -- |
-P001 | Exitoso | Exitoso | Exitoso 
-P002 | Exitoso | Exitoso | Exitoso 
-P003 | Exitoso | Exitoso | Exitoso 
-P004 | Exitoso | Exitoso | Exitoso 
-P005 | Exitoso | Exitoso | Exitoso 
-P006 | Exitoso | Exitoso | Exitoso 
-P007 | Exitoso | Exitoso | Exitoso 
-P008 | Exitoso | Exitoso | Exitoso 
-P009 | Exitoso | Exitoso | Exitoso 
-P0010 | Exitoso | Exitoso | Exitoso 
-P0011 | Exitoso | Exitoso | Exitoso 
-P0012 | Exitoso | Exitoso | Exitoso 
-P0013 | Exitoso | Exitoso | Exitoso 
-P0014 | Exitoso | Exitoso | Exitoso 
-P0015 | Exitoso | Exitoso | Exitoso 
+P001 | Exitoso | Exitoso | Exitoso | Exitoso
+P002 | Exitoso | Exitoso | Exitoso | Exitoso
+P003 | Exitoso | Exitoso | Exitoso | Exitoso
+P004 | Exitoso | Exitoso | Exitoso | Exitoso
+P005 | Exitoso | Exitoso | Exitoso | Exitoso
+P006 | Exitoso | Exitoso | Exitoso | Exitoso
+P007 | Exitoso | Exitoso | Exitoso | Exitoso
+P008 | Exitoso | Exitoso | Exitoso | Exitoso
+P009 | Exitoso | Exitoso | Exitoso | Exitoso
+P0010 | Exitoso | Exitoso | Exitoso | Exitoso
+P0011 | Exitoso | Exitoso | Exitoso | Exitoso
+P0012 | Exitoso | Exitoso | Exitoso | Exitoso
+P0013 | Exitoso | Exitoso | Exitoso | Exitoso
+P0014 | Exitoso | Exitoso | Exitoso | Exitoso
+P0015 | Exitoso | Exitoso | Exitoso | Exitoso
+P0016 | NA| NA | NA| Exitoso
