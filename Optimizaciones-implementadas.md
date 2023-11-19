@@ -12,3 +12,5 @@ La introducción de corutinas se llevó a cabo para abordar la concurrencia y la
 
 ### Lazy Grid
 Se implementaron LazyVerticalGrid y otras instancias de Lazy Grid para optimizar la carga y renderización de elementos en las listas o cuadrículas. Lazy Grid es una técnica que carga y muestra elementos de manera diferida, es decir, solo carga los elementos visibles en la pantalla en lugar de cargar todos los elementos de la lista de una vez. Esto mejora el rendimiento al reducir la carga inicial y permite una experiencia de desplazamiento más suave, especialmente en listas o cuadrículas con un gran número de elementos. 
+
+Como estas optimizaciones se vienen implementando desde el Sprint 1, no tenemos como comparar ya que al comenzar el desarrollo del Sprint 2 ya existian.
