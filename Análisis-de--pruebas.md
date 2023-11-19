@@ -1,12 +1,11 @@
-## Configuración
-![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/7b0b8d25-9c9f-42ce-be38-a6ebf57cc366)
-
 ## Análisis de resultados  Monkey Testing - Automaticas FireBase
 
 Los resultados de Firebase de Google proporcionan una visión detallada de diversos aspectos, incluyendo la usabilidad y el rendimiento de la aplicación. En términos de usabilidad, las etiquetas de contenido permiten a los desarrolladores categorizar y analizar la interacción de los usuarios con diferentes secciones de la aplicación, facilitando la comprensión de la preferencia y comportamiento del usuario. Además, la evaluación del contraste con 3 puntos a mejorar indica la necesidad de mejorar la accesibilidad para garantizar que la interfaz de usuario sea clara y comprensible para todos los usuarios.
 
 En cuanto al rendimiento, los tiempos de inicio de la aplicación, especialmente el rápido tiempo de 1 segundo y 45 milisegundos, sugieren una experiencia de usuario eficiente desde el lanzamiento. Los resultados detallados, como la latencia de entrada alta, el subproceso de la interfaz de usuario lento y las sincronizaciones verticales perdidas, proporcionan información específica sobre áreas que podrían beneficiarse de optimizaciones. La ausencia de comandos de diseño lentos y cargas de mapas de bits lentas es alentadora, destacando áreas de buen rendimiento en la aplicación. Estas estadísticas gráficas, combinadas, ofrecen a los desarrolladores una panorámica integral para perfeccionar tanto la usabilidad como el rendimiento de la aplicación.
 
+## Configuración
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/7b0b8d25-9c9f-42ce-be38-a6ebf57cc366)
 
 ## Resultado 
 
