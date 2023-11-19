@@ -14,3 +14,8 @@ P010 | Consultar listado de álbumes - HU01 | Ver listado de artistas favoritas 
 P011 | Consultar el listado de artistas, Músicos - HU03 | Ver listado de los músicos de la aplicación obtenidos desde la API | La app debe mostrar el listado de músicos en la pantalla, mostrando fotografía + nombre artístico. En caso de ser un usuario Coleccionista, debe poder ver el botón para agregar un músico a favoritos, en caso de ser un usuario Visitante, no debe ver dicho botón. | Automatizada | 
 P012 | Consultar el listado de artistas, Bandas - HU03 | Ver listado de las bandas de la aplicación obtenidos desde la API | La app debe mostrar el listado de bandas en la pantalla, mostrando fotografía + nombre artístico. En caso de ser un usuario Coleccionista, debe poder ver el botón para agregar una banda a favoritos, en caso de ser un usuario Visitante, no debe ver dicho botón. | Automatizada | 
 P013 | Consultar listado de coleccionistas - HU05 | Ver listado de los coleccionistas de la aplicación obtenidos desde la API | La app debe mostrar el listado de coleccionistas en la pantalla, mostrando el  nombre del coleccionista y nombres de sus artistas favoritos. Esto tanto para un usuario Visitante, como un Coleccionista, además, si es un usuario Coleccionista, el primer coleccionista que debe aparecer debe ser el mismo.  | Automatizada |  
+Resultados pruebas en dispositivos:
+
+Prueba/Dispositivo | 5.1 WVGA API 34 Emulador| Galaxi Nexus  | Pixel 3a 
+-- | -- | -- | -- |
+P001 | Exitoso | Exitoso | Exitoso 
