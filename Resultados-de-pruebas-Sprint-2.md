@@ -18,9 +18,10 @@ P014 | Consultar detalle de álbumes - HU02 | Ver detalle de un álbum en la apl
 P015 | Consultar detalle de álbumes - HU02 | Ver detalle de álbumes de la aplicación, sin internet |  Se debe mostrar un mensaje indicando "Error al actualizar los datos". Esto tanto para un usuario Visitante, como un Coleccionista. | Manual | Correcto| [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/33a400f4-13e9-4e81-9e7e-da79ceaef7e8)
 P016 | Consultar detalle de un artista- HU04 | Ver detalle de un artista en la aplicación | Si hay artistas guardados previamente en la base de datos local, se debe mostrar el detalle de un artista en pantalla mostrando los datos de este.  | Manual | Correcto| [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/4b06a791-e0e7-4dd8-8df1-3c60c0dd860f)
 P017 | Consultar detalle de un artista- HU04 | Ver detalle de un artista de la aplicación, sin internet|  Se debe mostrar un mensaje indicando "Error al actualizar los datos". Esto tanto para un usuario Visitante, como un Coleccionista. | Manual | Correcto|[Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/e4c49b00-3e01-49dd-8831-2cf7a131ea6f)
-P018 | Consultar detalle de un artista- HU04 | Ver detalle de un artista de la aplicación, sin internet |  Se debe mostrar un mensaje indicando "Error al actualizar los datos". Esto tanto para un usuario Visitante, como un Coleccionista. | Manual |  | [Issue] (https://github.com/tpambor/MISW4203-Vinilos-App/issues/138)
-P0016 | Consultar detalle de una banda - HU04 | Ver detalle de una banda en la aplicación | Si hay bandas guardadas previamente en la base de datos local, se debe mostrar el detalle de una banda en pantalla mostrando los datos de este.  | Manual | Correcto| Evidencia 
-P0017 | Consultar detalle de un álbum y artista - HU02 | Ver detalle de un álbum y artista  la aplicación | Si hay álbumes guardados previamente en la base de datos local, se debe mostrar el detalle del álbum  y artista en pantalla mostrando los datos de este.  | prueba exploratoria automatizada Firebase Testlab  | Correcto [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/99362b22-0dd8-47d5-aaf2-4e02b0303b8a) [Evidencia 2](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/a0681486-3e9e-47b2-ab9c-ff4d8a60e19f)| 
+P018 | Consultar detalle de un artista- HU04 | Ver detalle de un artista de la aplicación, sin internet |  Se debe mostrar un mensaje indicando "Error al actualizar los datos". Esto tanto para un usuario Visitante, como un Coleccionista. | Manual |  | [Issue](https://github.com/tpambor/MISW4203-Vinilos-App/issues/138)
+P019 | Consultar detalle de una banda - HU04 | Ver detalle de una banda en la aplicación | Si hay bandas guardadas previamente en la base de datos local, se debe mostrar el detalle de una banda en pantalla mostrando los datos de este.  | Manual | Correcto| [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/787afe7c-a21d-4b6e-bf87-d683fa800ef7)
+P018 | Consultar detalle de una banda- HU04 | Ver detalle de una banda de la aplicación, sin internet |  Se debe mostrar un mensaje indicando "Error al actualizar los datos". Esto tanto para un usuario Visitante, como un Coleccionista. | Manual | [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/81afa400-4955-4564-b267-eb3c910da1e7)| 
+P020 | Consultar detalle de un álbum y artista - HU02 | Ver detalle de un álbum y artista  la aplicación | Si hay álbumes guardados previamente en la base de datos local, se debe mostrar el detalle del álbum  y artista en pantalla mostrando los datos de este.  | prueba exploratoria automatizada Firebase Testlab  | Correcto [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/99362b22-0dd8-47d5-aaf2-4e02b0303b8a) [Evidencia 2](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/a0681486-3e9e-47b2-ab9c-ff4d8a60e19f)| 
 
 Resultados pruebas en dispositivos:
 
@@ -41,4 +42,8 @@ P0012 | Exitoso | Exitoso | Exitoso | Exitoso
 P0013 | Exitoso | Exitoso | Exitoso | Exitoso
 P0014 | Exitoso | Exitoso | Exitoso | Exitoso
 P0015 | Exitoso | Exitoso | Exitoso | Exitoso
-P0016 | NA| NA | NA| Exitoso
+P0016 | Exitoso | Exitoso | Exitoso | Exitoso
+P0017 | Exitoso | Exitoso | Exitoso | Exitoso
+P0018 | Exitoso | Exitoso | Exitoso | Exitoso
+P0019 | Exitoso | Exitoso | Exitoso | Exitoso
+P0020 | NA| NA | NA| Exitoso
