@@ -3,6 +3,7 @@ Desde el Sprint 1 se vienen realizando una serie de optimizaciones para que el c
 ### Almacenamiento local (Room y DAOs)
 La implementación de almacenamiento local se llevó a cabo mediante el uso de Room y DAOs. Esta estrategia se centra en mejorar la eficiencia al revisar primero si la información requerida está presente en el almacenamiento local. En caso de que los datos no estén disponibles localmente, se realiza una petición a la API correspondiente para obtener la información y, posteriormente, se almacena en la base de datos local. Esta optimización tiene como objetivo reducir la dependencia de la red y mejorar la velocidad de acceso a los datos.
 
+
 ### GlideImage
 La integración de GlideImage se implementó con el propósito de optimizar la carga y visualización de imágenes en la aplicación. GlideImage es una biblioteca de gestión de imágenes que facilita la carga asíncrona de imágenes, gestiona la memoria eficientemente y realiza almacenamiento en caché. Esta optimización mejora significativamente la experiencia del usuario al proporcionar una carga de imágenes más rápida y eficiente.
 
