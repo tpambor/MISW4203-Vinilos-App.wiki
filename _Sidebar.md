@@ -21,7 +21,7 @@
 * [Sprint 2](Sprint-2)
    * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
    * [Planeación - 6 de noviembre](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/EXVhXhRDiRJCn4LlGq7X9DIBKmu8yvClfrQXKe4wP6WmXg?e=A34mpF)
-   * [Reunión - 13 de noviembre]([Bitácora reunion.pdf](https://github.com/tpambor/MISW4203-Vinilos-App/files/13404673/Bitacora.reunion.pdf))
+   * [Reunión - 13 de noviembre](https://github.com/tpambor/MISW4203-Vinilos-App/files/13404673/Bitacora.reunion.pdf)
    * [Arquitectura del sistema](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
    * [Optimizaciones](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Optimizaciones-implementadas)
    * [Micro-optimizaciones](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Micro%E2%80%90optimizaciones-Sprint-2)
