@@ -57,3 +57,4 @@ P0022 | Exitoso | Exitoso | Exitoso | Exitoso
 Se puede observar como todas las 56 pruebas unitarias pasaron:
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/17149432/0f72e699-0aa5-4b4c-8f1d-c92e1e45ed7f)
 
+Las pruebas unitarias se hicieron sobre los ViewModel y el NetworkAdapter.
