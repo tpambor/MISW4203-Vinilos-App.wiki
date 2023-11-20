@@ -19,6 +19,7 @@
        * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Inventario-de-pruebas-manuales-y-automatizadas-E2E)
    * [Primera Versión](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint1-Avance)
 * [Sprint 2](Sprint-2)
+   * [APK](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint2)
    * [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
    * [Planeación - 6 de noviembre](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/EXVhXhRDiRJCn4LlGq7X9DIBKmu8yvClfrQXKe4wP6WmXg?e=A34mpF)
    * [Reunión - 13 de noviembre](https://github.com/tpambor/MISW4203-Vinilos-App/files/13404673/Bitacora.reunion.pdf)
