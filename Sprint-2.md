@@ -9,7 +9,6 @@ El apk se encuentra en la definición del release para el sprint 2: https://gith
 * [Reunión 13 de noviembre](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/EXpbXG6bSzdLhvAlrvskCd4BJ7XZK6mxrgevlm-tXEdm9A?e=EsKdjf)
 
 ## Optimizaciones realizadas
-## Optimizaciones realizadas
 [Optimizaciones](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Optimizaciones-implementadas)
 
 ## Micro-optimizaciones realizadas
@@ -23,5 +22,12 @@ El apk se encuentra en la definición del release para el sprint 2: https://gith
 ## Arquitectura de la aplicación
 [Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
 
+## Historias de usuario implementadas
+[Historias de usuario](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-2)
+
 ## Estrategia de pruebas
-[Estrategia de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13329530/EstrategiaPruebasVinilos.pdf)
+[Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-2)
+       * [Estrategia Pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13404861/EstrategiaPruebas.1.2.pdf)
+       * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-2)
+       * [Análisis de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/An%C3%A1lisis-de--pruebas)
+
