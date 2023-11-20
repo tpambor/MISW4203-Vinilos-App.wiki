@@ -9,6 +9,7 @@ El apk se encuentra en la definición del release para el sprint 2: https://gith
 * [Reunión 13 de noviembre](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/EXpbXG6bSzdLhvAlrvskCd4BJ7XZK6mxrgevlm-tXEdm9A?e=EsKdjf)
 
 ## Optimizaciones realizadas
+## Optimizaciones realizadas
 [Optimizaciones](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Optimizaciones-implementadas)
 
 ## Micro-optimizaciones realizadas
