@@ -1,3 +1,6 @@
+## APK
+El apk se encuentra en la definición del release para el sprint 2: https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint2
+
 ## Retrospectiva Sprint 1
 [Retrospectiva Sprint 1](Retrospectiva-Sprint-1)
 
