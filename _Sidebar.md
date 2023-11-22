@@ -34,5 +34,6 @@
        * [Análisis de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/An%C3%A1lisis-de--pruebas)
    * [Segunda Versión](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint2)
 * [Sprint 3](Sprint-3)
+   * [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
 
 -----------
