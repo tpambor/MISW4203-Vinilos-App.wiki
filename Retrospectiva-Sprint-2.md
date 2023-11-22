@@ -2,7 +2,7 @@
 ...
 
 ## Retrospectiva Starfish
-Tablero MIRO
+[Tablero MIRO](https://miro.com/app/board/uXjVNLy7qfg=/?share_link_id=259704741501)
 VIDEO
 
 ## Burndown Chart
