@@ -3,6 +3,7 @@
 
 ## Retrospectiva Starfish
 Tablero MIRO
+
 VIDEO
 
 ## Burndown Chart
