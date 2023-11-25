@@ -11,7 +11,7 @@ Como acciones de mejora, se propuso tener un entregable sólido en la primera se
 
 ## Retrospectiva Starfish
 [Tablero MIRO](https://miro.com/app/board/uXjVNLy7qfg=/?share_link_id=259704741501)
-VIDEO
+[VIDEO](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/Eb5PdxuS9EtPpoYC2GAT6F0BhGbMnjP6TYWDojmbRwA6SA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=upIcQW)
 
 ## Burndown Chart
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/124003683/8cea5599-c2a1-4218-b913-b2970b4b664c)
