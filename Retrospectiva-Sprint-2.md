@@ -10,7 +10,7 @@ En términos de compromisos, el equipo acordó revisar siempre los criterios de 
 Como acciones de mejora, se propuso tener un entregable sólido en la primera semana del sprint, no esperar a las dailies para pedir ayuda, y mostrar en detalle el código durante las dailies para facilitar la identificación y resolución de problemas.
 
 ## Retrospectiva Starfish
-[Tablero MIRO](https://miro.com/app/board/uXjVNLy7qfg=/?share_link_id=259704741501)
+[Tablero MIRO](https://miro.com/app/board/uXjVNLy7qfg=/?share_link_id=259704741501)  
 [VIDEO](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/Eb5PdxuS9EtPpoYC2GAT6F0BhGbMnjP6TYWDojmbRwA6SA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=upIcQW)
 
 ## Burndown Chart
