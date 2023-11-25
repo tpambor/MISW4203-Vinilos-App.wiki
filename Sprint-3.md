@@ -8,5 +8,11 @@
 ## Retrospectiva
 [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
 
+## Arquitectura de la aplicación
+[Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
+
+## Historias de usuario implementadas
+[Historias de usuario](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-3)
+
 ## Pruebas de accesibilidad
 [Reporte Accesibilidad](Accesibilidad)
