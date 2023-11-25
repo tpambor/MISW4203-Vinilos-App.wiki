@@ -8,6 +8,15 @@
 ## Retrospectiva
 [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
 
+## Optimizaciones realizadas
+[Optimizaciones](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Optimizaciones-implementadas)
+
+## Micro-optimizaciones realizadas
+[Micro-optimizaciones Sprint 3](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Micro%E2%80%90optimizaciones-Sprint-3)
+
+## Reporte perfilamiento
+[Perfilamiento en dispositivos físicos](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Perfilamiento-Sprint-3)
+
 ## Arquitectura de la aplicación
 [Arquitectura Vinilos App](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
 
