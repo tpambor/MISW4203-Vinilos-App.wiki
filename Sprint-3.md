@@ -1,5 +1,5 @@
 ## APK
-...
+El apk se encuentra en la definición del release para el sprint 3: https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint3-Avance
 
 ## Reuniones del equipo
 * [Planning 20 de noviembre](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/Eb8hfBO7kRpIr-7HIa5haqQBCxsP4oF7RbzsynE6xGqB_A?e=cOakVP)
