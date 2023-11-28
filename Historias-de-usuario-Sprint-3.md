@@ -9,6 +9,7 @@ HU05 | Consultar listado de coleccionistas | Como usuario visitante quiero co
 HU06 | Consultar la información detallada de coleccionista | Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales | Camilo y Tim
 HU07 | Crear un álbum | Como coleccionista quiero agregar un álbum al listado para actualizar el catálogo | Viviana y Laura
 HU08 | Asociar tracks con un álbum | Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Todos
+HU09 | Comentar un álbum | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión | Tim
 HU10 | Agregar artistas favoritos | Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales | Tim
 
 
