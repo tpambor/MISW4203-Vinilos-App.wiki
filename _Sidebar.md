@@ -38,6 +38,7 @@
    * [Reporte de accesibilidad](Accesibilidad)
    * [Arquitectura del sistema](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
    * [Optimizaciones](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Optimizaciones-implementadas-‐-Sprint-3)
+   * [Micro-optimizaciones](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Micro‐optimizaciones-Sprint-3)
    * [Historias de usuario](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-3)
    * [Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-3)
        * [Estrategia Pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13483566/EstrategiaPruebas.1.3.pdf)
