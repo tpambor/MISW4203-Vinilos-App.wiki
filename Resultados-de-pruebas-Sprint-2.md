@@ -23,7 +23,8 @@ P019 | Consultar detalle de una banda- HU04 | Ver detalle de una banda de la apl
 P020 | Consultar detalle de un álbum y artista - HU02 | Ver detalle de un álbum y artista  la aplicación | Si hay álbumes guardados previamente en la base de datos local, se debe mostrar el detalle del álbum  y artista en pantalla mostrando los datos de este.  | Prueba exploratoria automatizada Firebase Testlab  |  [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/99362b22-0dd8-47d5-aaf2-4e02b0303b8a) [Evidencia 2](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/a0681486-3e9e-47b2-ab9c-ff4d8a60e19f)| 
 P021 | Consultar detalle músico - HU04 | Ver el detalle de un músico | La app debe mostrar el detalle de un músico en la pantalla, mostrando la imagen del músico, nombre, fecha de nacimiento, descripción y álbumes. Esto tanto para un usuario Visitante, como un Coleccionista, además, si es un usuario Coleccionista, debe poder divisar los botones "Agregar" en álbumes.  | Automatizada | [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/17149432/11e51d32-83cf-4a03-8a27-43229255fb9b) |
 P022 | Consultar detalle banda - HU04 | Ver el detalle de una banda | La app debe mostrar el detalle de una banda en la pantalla, mostrando la imagen del grupo, nombre, fecha de creación, descripción, integrantes y álbumes. Esto tanto para un usuario Visitante, como un Coleccionista, además, si es un usuario Coleccionista, debe poder divisar los botones "Agregar" en integrantes y álbumes.  | Automatizada | [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/17149432/8b45c367-ae03-4ed1-9dca-eb9854e2c58a) |
-
+P023 | Consultar la información detallada de coleccionista - HU06 | Ver el detalle de un coleccionista| Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales  | Manual| [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/dc0abc57-a415-4ef8-b62c-c110b56ad96a) |
+P024 | Crear un álbum - HU07 | Crear un álbum |Como coleccionista quiero agregar un álbum al listado para actualizar el catálogo  | Manual| [Evidencia]() |
 
 Resultados pruebas en dispositivos:
 
@@ -50,6 +51,7 @@ P0018 | Exitoso | Exitoso | Exitoso | Exitoso
 P0019 | Exitoso | Exitoso | Exitoso | Exitoso
 P0020 | NA| NA | NA| Exitoso
 P0021 | Exitoso | Exitoso | Exitoso | Exitoso
+P0022 | Exitoso | Exitoso | Exitoso | Exitoso
 P0022 | Exitoso | Exitoso | Exitoso | Exitoso
 
 ## Pruebas Unitarias
