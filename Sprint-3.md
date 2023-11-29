@@ -3,7 +3,7 @@ El apk se encuentra en la definición del release para el sprint 3: https://gith
 
 ## Reuniones del equipo
 * [Planning 20 de noviembre](https://uniandes-my.sharepoint.com/:b:/g/personal/ld_molina11_uniandes_edu_co/Eb8hfBO7kRpIr-7HIa5haqQBCxsP4oF7RbzsynE6xGqB_A?e=cOakVP)
-* Reunión 27 de noviembre
+* [Reunión 27 de noviembre](https://uniandes-my.sharepoint.com/:b:/g/personal/c_ramirezr2_uniandes_edu_co/EUGtn4CrfxVFoCirShmmtu4BAi1G4gzOsjqqHYEap8kjcg?e=hWWBSM)
 
 ## Retrospectiva
 [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
