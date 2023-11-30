@@ -1,5 +1,5 @@
 ## Reporte de pruebas de accesibilidad
-Cada historia de usuario fue sometida a  evaluada con las app _Prueba de Accesibilidad_ y la funcionalidad _Talkback_ activada. Se ha registrado evidencia de cada ejecución, junto con un enlace a las incidencias generadas en caso de haberse identificado mejoras por realizar. Si la incidencia aparece como cerrada, significa que el problema de accesibilidad fue corregido.
+Cada historia de usuario fue evaluada con las app _Prueba de Accesibilidad_ y la funcionalidad _Talkback_ activada. Se ha registrado evidencia de cada ejecución, junto con un enlace a las incidencias generadas en caso de haberse identificado mejoras por realizar. Si la incidencia aparece como cerrada, significa que el problema de accesibilidad fue corregido.
 
 ### App _Prueba de Accesibilidad_ y _Talkback_
 | ID | Funcionalidad | Descripción | Evidencia | Link Incidencia | Dispositivo usado para evaluación |
