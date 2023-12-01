@@ -12,7 +12,13 @@ En cuanto al rendimiento, los tiempos de inicio de la aplicación, especialmente
 
 Id Prueba | Funcionalidad | Nombre escenario | Descripción Prueba | Tipo de prueba | Evidencia | Link incidencia
 -- | -- | -- | -- | -- | -- | --
+P01 |  Consultar catálogo de álbumes | Como usuario visitante quiero navegar el catálogo de los álbumes para escoger los que más me interesan | Si hay álbumes guardados previamente en la base de datos local, se debe mostrar el detalle del álbum  y artista en pantalla mostrando los datos de este.  | Prueba exploratoria automatizada Firebase Testlab  |  [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/99362b22-0dd8-47d5-aaf2-4e02b0303b8a) [Evidencia 2](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/a0681486-3e9e-47b2-ab9c-ff4d8a60e19f)| 
 P01 | Consultar detalle de un álbum y artista - HU02 | Ver detalle de un álbum y artista  la aplicación | Si hay álbumes guardados previamente en la base de datos local, se debe mostrar el detalle del álbum  y artista en pantalla mostrando los datos de este.  | Prueba exploratoria automatizada Firebase Testlab  |  [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/99362b22-0dd8-47d5-aaf2-4e02b0303b8a) [Evidencia 2](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/a0681486-3e9e-47b2-ab9c-ff4d8a60e19f)| 
+
+
+
+
+
 
 
 ## Resultado 
