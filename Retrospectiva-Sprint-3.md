@@ -10,7 +10,7 @@ Como acciones de mejora, se propuso dinamizar la práctica de pair programming p
 
 ## Retrospectiva Starfish
 * [Tablero MIRO](https://miro.com/app/board/uXjVNIQ-_xg=/?share_link_id=892469771134)
-* Video
+* [Video](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/Efst6wzekv5JgencahlYBmkBHnRP_xpZKpoh8UiT5Gg6eQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=NN40pH)
 
 
 ## Burndown Chart
