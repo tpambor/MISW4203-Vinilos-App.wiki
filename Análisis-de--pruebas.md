@@ -25,10 +25,15 @@ P01 | Consultar detalle de un álbum y artista - HU02 | Ver detalle de un álbum
 
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/bcad3dc8-690a-472e-b791-ead871e1d9d8)
 
-### Rendimiento
+### Rendimiento Sprint 2
 
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/fcfc1d33-b87a-4450-8a18-deec8499e7d7)
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/7101e398-500f-4965-9e8d-7526153978cd)
+
+### Rendimiento Sprint 3
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/d895edf2-310e-4738-8044-a7c0932a7d4c)
+
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/7ec86cd4-c0d8-4fbf-8f68-6c3a239e8f34)
 
 
 ### Accesibilidad Sprint 2
