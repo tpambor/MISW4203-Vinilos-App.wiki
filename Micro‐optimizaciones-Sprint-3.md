@@ -1,17 +1,11 @@
 Poner pull request donde se vea los resultados del sonarqube
 
-## Bugs
-[0](https://sonarcloud.io/project/issues?resolved=false&types=BUG&id=tpambor_MISW4203-Vinilos-App)
+## Bugs, Code Smells, Vulnerabilities, Security Hotspots
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/8fa07b45-b01d-43dd-8cfc-8be0c5236d2c)
 
-## Code Smells
-[0](https://sonarcloud.io/project/issues?resolved=false&types=CODE_SMELL&id=tpambor_MISW4203-Vinilos-App)
+## Converage
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/004cb1cc-d517-42de-9360-328e1704732a)
 
-## Vulnerabilities
-[0](https://sonarcloud.io/project/issues?resolved=false&types=VULNERABILITY&id=tpambor_MISW4203-Vinilos-App)
-
-## Security Hotspots
-![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/e5047c62-10ae-4b2a-94d7-8787cc59d4ca)
-
-
-#Duplications 
+ 
+## Duplications 
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/08a405d6-d978-4a01-9e47-2eeddf8a8bda)
