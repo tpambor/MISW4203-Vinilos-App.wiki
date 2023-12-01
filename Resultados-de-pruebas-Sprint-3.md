@@ -27,16 +27,16 @@ P023 | Consultar la información detallada de coleccionista - HU06 | Ver el deta
 P026 | Consultar la información detallada de coleccionista - HU06 | Ver el detalle de un coleccionista| Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales  | Automatizadas| [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/cac066e4-36b5-4086-89b5-2e4b2dd31520) |
 P024 | Crear un álbum - HU07 | Crear un álbum |Como coleccionista quiero agregar un álbum al listado para actualizar el catálogo  | Manual|[Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/fd6826f6-b31b-46ae-aecf-a51215f6a013)|
 P027 | Crear un álbum - HU07 | Crear un álbum |Como coleccionista quiero agregar un álbum al listado para actualizar el catálogo  | Automatizadas|[Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/df7c28db-5ba1-4471-92a9-d960bf1bb689) |
-P028 | Asociar tracks con un álbum - HU08| Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Manual|  |
+P028 | Asociar tracks con un álbum - HU08| Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Manual|  [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/6be14d53-4c57-4303-a458-a21335d33ffd)|
 P028 | Asociar tracks con un álbum - HU08| Como coleccionista quiero agregar tracks a un álbum para actualizar el catálogo | Automatizadas| [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/c50ee0ad-74d0-4775-a41f-aff9076c31ac) |
-P030 | Comentar un álbum - HU09 | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión  | Manual| |
+P030 | Comentar un álbum - HU09 | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión  | Manual| [Comentar un álbum - HU09 .webm](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/ca870b59-cf20-4f29-9fc1-8e4c4a80d555)|
 P029 | Comentar un álbum - HU09 | Como coleccionista quiero comentar un álbum para dar a conocer mi opinión  | Automatizadas| [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/52940242-d568-470e-a583-dbdd387d93e1)|
-P030 | Agregar artistas favoritos - HU10| Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales  | Manual| |
+P030 | Agregar artistas favoritos - HU10| Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales  | Manual|  [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/ba5b75df-8942-455a-8749-f28dc1cf57a7)|
 P029 | Agregar artistas favoritos - HU10| Como coleccionista quiero agregar mis artistas favoritos para que los demás usuarios conozcan mis gustos musicales  | Automatizadas| |
-P030 | Agregar músicos a una banda - HU12| Como coleccionista quiero agregar músicos a una banda para actualizar su información  | Manual| |
+P030 | Agregar músicos a una banda - HU12| Como coleccionista quiero agregar músicos a una banda para actualizar su información  | Manual| [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/82a7cf87-a321-4083-bbb6-26fb64408be3)|
 P029 | Agregar músicos a una banda - HU12| Como coleccionista quiero agregar músicos a una banda para actualizar su información | Automatizadas| |
 P030 | Agregar un álbum a un artista - HU15|Como coleccionista quiero agregar un álbum a un artista para actualizar su información | Manual| |
-P029 | Agregar un álbum a un artista - HU15| Como coleccionista quiero agregar un álbum a un artista para actualizar su información| Automatizadas| |
+P029 | Agregar un álbum a un artista - HU15| Como coleccionista quiero agregar un álbum a un artista para actualizar su información| Automatizadas| [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/5c562706-a9d5-4a36-bc99-71ff33ecb1f5)|
 
 
 Resultados pruebas en dispositivos:
