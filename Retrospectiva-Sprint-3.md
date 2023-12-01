@@ -14,3 +14,4 @@ Como acciones de mejora, se propuso dinamizar la práctica de pair programming p
 
 
 ## Burndown Chart
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/124003683/134d0462-d7dd-412f-9412-3552a10351c9)
