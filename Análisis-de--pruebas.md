@@ -31,8 +31,12 @@ P01 | Consultar detalle de un álbum y artista - HU02 | Ver detalle de un álbum
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/7101e398-500f-4965-9e8d-7526153978cd)
 
 
-### Accesibilidad
+### Accesibilidad Sprint 2
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/0866ba9b-d2a1-4e80-8700-3812f45c8fe9)
+
+### Accesibilidad Sprint 3
+
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/cf1b27d6-72bf-408f-8fd4-b62bfdd5339f)
 
 * Contraste bajo (3)
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/35093e46-0005-4bf5-a300-aec6abbba3c4)
