@@ -66,6 +66,20 @@ P0020 | NA| NA | NA| Exitoso
 P0021 | Exitoso | Exitoso | Exitoso | Exitoso
 P0022 | Exitoso | Exitoso | Exitoso | Exitoso
 P0022 | Exitoso | Exitoso | Exitoso | Exitoso
+P0023 | Exitoso | Exitoso | Exitoso | Exitoso
+P0024 | Exitoso | Exitoso | Exitoso | Exitoso
+P0025 | Exitoso | Exitoso | Exitoso | Exitoso
+P0026 | Exitoso | Exitoso | Exitoso | Exitoso
+P0027 | Exitoso | Exitoso | Exitoso | Exitoso
+P0028 | Exitoso | Exitoso | Exitoso | Exitoso
+P0029 | Exitoso | Exitoso | Exitoso | Exitoso
+P0030 | Exitoso | Exitoso | Exitoso | Exitoso
+P0031 | Exitoso | Exitoso | Exitoso | Exitoso
+P0032 | Exitoso | Exitoso | Exitoso | Exitoso
+P0033 | Exitoso | Exitoso | Exitoso | Exitoso
+P0034 | Exitoso | Exitoso | Exitoso | Exitoso
+P0035 | Exitoso | Exitoso | Exitoso | Exitoso
+P0036 | Exitoso | Exitoso | Exitoso | Exitoso
 
 ## Pruebas Unitarias
 
