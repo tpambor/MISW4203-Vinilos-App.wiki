@@ -25,9 +25,9 @@ El apk se encuentra en la definición del release para el sprint 3: https://gith
 [Historias de usuario](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-3)
 
 ## Estrategia de pruebas
-[Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-2)
+[Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-3)
 * [Estrategia Pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13404861/EstrategiaPruebas.1.2.pdf)
-* [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-2)
+* [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-3)
 * [Análisis de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/An%C3%A1lisis-de--pruebas)
 
 ### Pruebas de accesibilidad
