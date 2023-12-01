@@ -14,7 +14,7 @@
 | [HU12](HU12) | Agregar músicos a una banda | **Como** coleccionista **quiero** agregar músicos a una banda **para** actualizar su información | Tim | 2 | Sprint 3 |
 | [HU13](HU13) | Crear premios | **Como** coleccionista **quiero** crear nuevos premios **para** poder asociarlos a los artistas |                 | | |
 | [HU14](HU14) | Agregar un premio a un artista | **Como** coleccionista **quiero** agregar un premio a un artista **para** actualizar su información |                 | | |
-| [HU15](HU15) | Agregar un álbum a un artista | **Como** coleccionista **quiero** agregar un álbum a un artista **para** actualizar su información | Tim | 2 | |
+| [HU15](HU15) | Agregar un álbum a un artista | **Como** coleccionista **quiero** agregar un álbum a un artista **para** actualizar su información | Tim | 2 | Sprint 3 |
 
 
 
