@@ -1,5 +1,7 @@
 Poner pull request donde se vea los resultados del sonarqube
 
+[SonarQube](https://sonarcloud.io/project/pull_requests_list?id=tpambor_MISW4203-Vinilos-App)
+
 ## Bugs, Code Smells, Vulnerabilities, Security Hotspots
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/8fa07b45-b01d-43dd-8cfc-8be0c5236d2c)
 
