@@ -87,3 +87,9 @@ Se puede observar como todas las 72 pruebas unitarias pasaron:
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/17149432/6516cdef-b69f-409b-862d-f239f5df4a9e)
 
 Las pruebas unitarias se hicieron sobre los ViewModel y el NetworkAdapter.
+
+## Pruebas de reconocimiento
+
+adb monkey [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EUyOSz79-8ZLmyKchU-eYsEBtpyCQlegeTCARSXHQdMqWQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=qh1yim)
+
+Compose monkey [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EehIpJfu2VhGsry4DejpfecBd_igYbt6aDPoel6iJGEZdQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ZxSyRJ)
