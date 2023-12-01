@@ -35,6 +35,7 @@
    * [Segunda Versión](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint2)
 * [Sprint 3](Sprint-3)
    * [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+   * [Retrospectiva Sprint 3](Retrospectiva-Sprint-3)
    * [Reporte de accesibilidad](Accesibilidad)
    * [Arquitectura del sistema](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Arquitectura-Vinilos-App)
    * [Optimizaciones](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Optimizaciones-implementadas-‐-Sprint-3)
