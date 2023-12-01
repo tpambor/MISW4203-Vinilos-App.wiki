@@ -17,9 +17,14 @@ P01 | Consultar detalle de un álbum y artista - HU02 | Ver detalle de un álbum
 
 ## Resultado 
 
-### Pruebas ejecutadas correctamente 
+### Pruebas ejecutadas correctamente Sprint 2
 
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/f16a8e52-a19a-4634-927b-1794b16031e3)
+
+### Pruebas ejecutadas correctamente Sprint 3
+
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/07b63692-faa0-4ba9-9c3b-4372771533c4)
+
 
 ### Capturas de pantallas 
 
