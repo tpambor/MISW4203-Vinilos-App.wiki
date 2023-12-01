@@ -7,6 +7,7 @@ El apk se encuentra en la definición del release para el sprint 3: https://gith
 
 ## Retrospectiva
 [Retrospectiva Sprint 2](Retrospectiva-Sprint-2)
+[Retrospectiva Sprint 3](Retrospectiva-Sprint-3)
 
 ## Optimizaciones realizadas
 [Optimizaciones](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Optimizaciones-implementadas)
