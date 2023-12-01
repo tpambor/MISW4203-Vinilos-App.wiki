@@ -7,6 +7,14 @@ En cuanto al rendimiento, los tiempos de inicio de la aplicación, especialmente
 ## Configuración
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/7b0b8d25-9c9f-42ce-be38-a6ebf57cc366)
 
+
+## Pruebas de reconocimiento
+
+Id Prueba | Funcionalidad | Nombre escenario | Descripción Prueba | Tipo de prueba | Evidencia | Link incidencia
+-- | -- | -- | -- | -- | -- | --
+P01 | Consultar detalle de un álbum y artista - HU02 | Ver detalle de un álbum y artista  la aplicación | Si hay álbumes guardados previamente en la base de datos local, se debe mostrar el detalle del álbum  y artista en pantalla mostrando los datos de este.  | Prueba exploratoria automatizada Firebase Testlab  |  [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/99362b22-0dd8-47d5-aaf2-4e02b0303b8a) [Evidencia 2](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/a0681486-3e9e-47b2-ab9c-ff4d8a60e19f)| 
+
+
 ## Resultado 
 
 ### Pruebas ejecutadas correctamente 
@@ -32,12 +40,5 @@ En cuanto al rendimiento, los tiempos de inicio de la aplicación, especialmente
 * Etiquetas de contenido (4)
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/697e6706-00e0-42b0-ae33-7728cde8b12b)
 
-
-## Pruebas de reconocimiento
-
-## Pruebas E2E
-Id Prueba | Funcionalidad | Nombre escenario | Descripción Prueba | Tipo de prueba | Evidencia | Link incidencia
--- | -- | -- | -- | -- | -- | --
-P01 | Consultar detalle de un álbum y artista - HU02 | Ver detalle de un álbum y artista  la aplicación | Si hay álbumes guardados previamente en la base de datos local, se debe mostrar el detalle del álbum  y artista en pantalla mostrando los datos de este.  | Prueba exploratoria automatizada Firebase Testlab  |  [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/99362b22-0dd8-47d5-aaf2-4e02b0303b8a) [Evidencia 2](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/a0681486-3e9e-47b2-ab9c-ff4d8a60e19f)| 
 
 
