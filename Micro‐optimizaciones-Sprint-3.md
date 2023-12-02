@@ -6,6 +6,7 @@
 - [Eliminar código duplicado](https://github.com/tpambor/MISW4203-Vinilos-App/pull/181/commits/b761f82b57d6e721e7754d1f0642fe067a1c3daa)
 - [Formatting %d followed by words ("caracteres"): This should probably be a plural rather than a string](https://github.com/tpambor/MISW4203-Vinilos-App/pull/181/commits/f54d2f3a3deb1fd5e5ff18f12ff5f6e958ce87af)
 - [Evitar la creación de objetos innecesarios](https://github.com/tpambor/MISW4203-Vinilos-App/pull/183/commits/8104b0cc18bc75f2b452f726b5dd5380bb69b4ad)
+- [Eliminar código duplicado](https://github.com/tpambor/MISW4203-Vinilos-App/pull/185/commits/7c4dffd612cadf704f2d7356c6f6f9a3c1ec9852)
 
 [SonarQube](https://sonarcloud.io/project/pull_requests_list?id=tpambor_MISW4203-Vinilos-App)
 
