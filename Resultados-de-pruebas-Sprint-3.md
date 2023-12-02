@@ -39,7 +39,10 @@ P035 | Agregar un álbum a un artista - HU15|  Un coleccionista pueda Agregar un
 P036 | Agregar un álbum a un artista - HU15| Un coleccionista pueda Agregar un álbum a un artista| Como coleccionista quiero agregar un álbum a un artista para actualizar su información| Automatizadas| [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/5c562706-a9d5-4a36-bc99-71ff33ecb1f5) | Sin Incidencia
 
 
-### Resultados pruebas en dispositivos
+### Resultados pruebas en dispositivos (Pruebas de compatibilidad)
+
+Evidencia
+- [Pixel 3a (API 34)](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/43cdd9cd-a49e-4e77-bf7a-20711821f791)
 
 Prueba/Dispositivo | Pixel 3a (API 34) | Samsung SM-G998B (API 33) | Pixel 5 (API 29) | 5.1" WVGA (API 24)
 -- | -- | -- | -- | -- |
