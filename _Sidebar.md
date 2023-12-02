@@ -43,8 +43,11 @@
    * [Perfilamiento](https://github.com/tpambor/MISW4203-Vinilos-App/files/13533493/Reporte.perfilamiento.1.pdf)
    * [Historias de usuario](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Historias-de-usuario-Sprint-3)
    * [Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-3)
-       * [Estrategia Pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13532715/EstrategiaPruebas.17.pdf)
+       * [Estrategia Pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13537202/EstrategiaPruebas.18.pdf)
        * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-3)
        * [Firebase LE2121](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-LE2121-%E2%80%90-API-33)
        * [Firebase Redmi 6A](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-Redmi-6A-%E2%80%90-API-27)
    * [Tercera Versión](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint3)
+
+
+
