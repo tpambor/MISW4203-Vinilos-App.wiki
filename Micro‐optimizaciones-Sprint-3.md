@@ -3,6 +3,7 @@
 - [Reducir complejidad de función (Sonarqube)](https://sonarcloud.io/project/issues?resolutions=FIXED&pullRequest=166&id=tpambor_MISW4203-Vinilos-App&open=AYwWR5ozZ-kpKPz_BV7w) [Solución](https://github.com/tpambor/MISW4203-Vinilos-App/pull/166/commits/bd82f8d52a0d0be01677d2290dde2a31d5dfa640)
 - [Eliminar libreria no utilizada](https://github.com/tpambor/MISW4203-Vinilos-App/pull/181/commits/a75836c8e61b1c2b5d6d7b1276320ced9103ede0)
 - [Eliminar código duplicado](https://github.com/tpambor/MISW4203-Vinilos-App/pull/181/commits/f58c133da543b01a383598b249dd80704323a580)
+- [Eliminar código duplicado](https://github.com/tpambor/MISW4203-Vinilos-App/pull/181/commits/b761f82b57d6e721e7754d1f0642fe067a1c3daa)
 
 [SonarQube](https://sonarcloud.io/project/pull_requests_list?id=tpambor_MISW4203-Vinilos-App)
 
