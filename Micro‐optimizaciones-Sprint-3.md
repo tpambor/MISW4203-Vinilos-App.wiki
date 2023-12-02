@@ -19,21 +19,20 @@ Micro-optimizaciones incluidas en el Sprint 3:
 - [Eliminar imports no utilizados](https://github.com/tpambor/MISW4203-Vinilos-App/pull/186/commits/e5cb7bdf520e175ba25252ff6cb6c8fbe2d8d594)
 
 # SonarQube
-
-[SonarQube](https://sonarcloud.io/project/pull_requests_list?id=tpambor_MISW4203-Vinilos-App)
+[Enlace a SonarQube](https://sonarcloud.io/project/overview?id=tpambor_MISW4203-Vinilos-App)
 
 ## Quality Gate
 
-![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/1f614224-f8df-47eb-b374-b1857bd077e6)
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/2ccf516f-b0d9-4cf9-ad4e-03edb24d393b)
 
 ## Bugs, Code Smells, Vulnerabilidades, Security Hotspots
-![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/8fa07b45-b01d-43dd-8cfc-8be0c5236d2c)
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/2209856a-a52e-4d52-9697-8f32a1df2d65)
 
 ## Coverage
-![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/004cb1cc-d517-42de-9360-328e1704732a)
- 
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/b0a54198-b65d-40bd-ba0f-17ea285cd377)
+
 ## Duplicaciones
-![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/08a405d6-d978-4a01-9e47-2eeddf8a8bda)
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/bb24ab18-2a8a-4587-8c53-5c5eafbe5dee)
 
 ## Validaciones formularios
 En relación a los formularios, inicialmente se había tomado la decisión de realizar validaciones en tiempo real, lo que implicaba verificar y aplicar validaciones conforme se detectaban cambios. A pesar de que esta elección mejoraba la experiencia del usuario, se observó que generaba una carga excesiva en dispositivos al trabajar con formularios extensos. Por esta razón, se determinó que, en casos de formularios más extensos, se llevarían a cabo validaciones "one-time", es decir, únicamente en un momento específico. En nuestro contexto, estas validaciones se ejecutan al hacer clic en el botón "Agregar".
