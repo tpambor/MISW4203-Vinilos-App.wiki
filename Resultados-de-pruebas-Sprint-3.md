@@ -97,6 +97,7 @@ Las pruebas unitarias se hicieron sobre los ViewModel y el NetworkAdapter.
 
 ## Pruebas de reconocimiento
 
-adb monkey [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EUyOSz79-8ZLmyKchU-eYsEBtpyCQlegeTCARSXHQdMqWQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=qh1yim)
-
-Compose monkey [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EehIpJfu2VhGsry4DejpfecBd_igYbt6aDPoel6iJGEZdQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ZxSyRJ)
+Id Prueba | Descripción Prueba | Tipo de prueba | Evidencia | Link incidencia
+-- | -- | -- | -- | --
+RE01 | [UI/Application Exerciser Monkey](https://developer.android.com/studio/test/other-testing-tools/monkey) | Automatizada, exploración aleatoria | [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EUyOSz79-8ZLmyKchU-eYsEBtpyCQlegeTCARSXHQdMqWQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=qh1yim) | Sin Incidencia
+RE02 | [Monkey basado en Jetpack Compose]() | Automatizada, exploración aleatoria | [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EehIpJfu2VhGsry4DejpfecBd_igYbt6aDPoel6iJGEZdQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ZxSyRJ) | Sin Incidencia
