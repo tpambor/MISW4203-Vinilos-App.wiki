@@ -47,4 +47,4 @@
        * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-3)
        * [Firebase LE2121](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-LE2121-%E2%80%90-API-33)
        * [Firebase Redmi 6A](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-Redmi-6A-%E2%80%90-API-27)
-   * [Tercera Versión]()
+   * [Tercera Versión](https://github.com/tpambor/MISW4203-Vinilos-App/releases/tag/Sprint3)
