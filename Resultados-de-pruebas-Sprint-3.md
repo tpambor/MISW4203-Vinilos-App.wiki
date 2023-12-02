@@ -89,8 +89,9 @@ P0036 | Exitoso | Exitoso | Exitoso | Exitoso
 
 ## Pruebas Unitarias
 
-Se puede observar como todas las 72 pruebas unitarias pasaron:
-![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/17149432/6516cdef-b69f-409b-862d-f239f5df4a9e)
+Se puede observar como todas las 126 pruebas unitarias pasaron:
+
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/549daabf-1c03-438d-af50-c7881772193a)
 
 Las pruebas unitarias se hicieron sobre los ViewModel y el NetworkAdapter.
 
