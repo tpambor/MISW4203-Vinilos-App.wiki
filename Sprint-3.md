@@ -26,7 +26,7 @@ El apk se encuentra en la definición del release para el sprint 3: https://gith
 
 ## Estrategia de pruebas
 [Plan de pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-3)
-* [Estrategia Pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13537202/EstrategiaPruebas.18.pdf)
+* [Estrategia Pruebas](https://github.com/tpambor/MISW4203-Vinilos-App/files/13537293/EstrategiaPruebas.19.pdf)
 * [Inventario y escenarios](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Resultados-de-pruebas-Sprint-3)
 * [Firebase Test Lab LE2121](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-LE2121-%E2%80%90-API-33)
 * [Firebase Test Lab Redmi 6A](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-Redmi-6A-%E2%80%90-API-27)
