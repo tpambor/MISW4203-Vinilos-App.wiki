@@ -103,6 +103,7 @@ RE01 | [UI/Application Exerciser Monkey](https://developer.android.com/studio/te
 RE02 | [Monkey basado en Jetpack Compose]() | Automatizada, exploración aleatoria | [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/EehIpJfu2VhGsry4DejpfecBd_igYbt6aDPoel6iJGEZdQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=ZxSyRJ) | Sin Incidencia
 RE03 | Firebase Test Lab Prueba Robo con Redmi 6A (API 27) | Automatizada, exploración sistemática | [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-Redmi-6A-%E2%80%90-API-27) | Sin Incidencia
 RE04 | Firebase Test Lab Prueba Robo con LE2121 (API 33) | Automatizada, exploración sistemática | [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-LE2121-%E2%80%90-API-33) | Sin Incidencia
+RE05 | Exploración manual | Manual | [Evidencia](https://uniandes-my.sharepoint.com/:v:/g/personal/t_pambor_uniandes_edu_co/ETO7GK5KsXxEmdg7HN857d8Bx4waHXw7QChs4BF2nHkB6g?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0RpcmVjdCJ9fQ&e=JlWdJ2) | Sin Incidencia
 
 Reporte Firebase Test Lab
 - [LE2121 (API 33)](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-LE2121-%E2%80%90-API-33)
