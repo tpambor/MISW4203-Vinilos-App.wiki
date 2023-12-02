@@ -1,5 +1,10 @@
+Se desarrolló una estrategia de integración continua que incluye el análisis estático de código con Sonarqube y Android Lint. Los resultados se incluyeron como comentarios en cada pull request.
+
+Ejemplo:
 
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/abf955d6-75f7-47a4-a69b-7ad6515d4659)
+
+Además, durante la revisión del código se realizó una revisión manual en busca de posibles micro-optimizaciones. Así se garantizaba que el código integrado en la rama de desarrollo tiene alta calidad y que se aprovecha al máximo el potencial de optimización.
 
 Micro-optimizaciones incluidas en el Sprint 3:
 - [Eliminar imports no utilizados](https://github.com/tpambor/MISW4203-Vinilos-App/pull/155/commits/a23971e90c73dbbe7c3185752f92c816919f1c07)
