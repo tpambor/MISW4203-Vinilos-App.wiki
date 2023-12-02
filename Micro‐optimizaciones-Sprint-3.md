@@ -34,5 +34,8 @@ Micro-optimizaciones incluidas en el Sprint 3:
 ## Duplicaciones
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/bb24ab18-2a8a-4587-8c53-5c5eafbe5dee)
 
+# Android Lint
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/ac1818f9-e967-48d8-8f8c-ce2398a98768)
+
 ## Validaciones formularios
 En relación a los formularios, inicialmente se había tomado la decisión de realizar validaciones en tiempo real, lo que implicaba verificar y aplicar validaciones conforme se detectaban cambios. A pesar de que esta elección mejoraba la experiencia del usuario, se observó que generaba una carga excesiva en dispositivos al trabajar con formularios extensos. Por esta razón, se determinó que, en casos de formularios más extensos, se llevarían a cabo validaciones "one-time", es decir, únicamente en un momento específico. En nuestro contexto, estas validaciones se ejecutan al hacer clic en el botón "Agregar".
