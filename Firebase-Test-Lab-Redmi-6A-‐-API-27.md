@@ -1,3 +1,6 @@
+### Configuración
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/169425/7b0b8d25-9c9f-42ce-be38-a6ebf57cc366)
+
 ### Resumen
 
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/2a7b4690-0b78-42c3-9c71-71b5a9285e7e)
