@@ -62,7 +62,7 @@ P0016 | Exitoso | Exitoso | Exitoso | Exitoso
 P0017 | Exitoso | Exitoso | Exitoso | Exitoso
 P0018 | Exitoso | Exitoso | Exitoso | Exitoso
 P0019 | Exitoso | Exitoso | Exitoso | Exitoso
-P0020 | NA| NA | NA| Exitoso
+P0020 | Exitoso | Exitoso | Exitoso | Exitoso
 P0021 | Exitoso | Exitoso | Exitoso | Exitoso
 P0022 | Exitoso | Exitoso | Exitoso | Exitoso
 P0022 | Exitoso | Exitoso | Exitoso | Exitoso
