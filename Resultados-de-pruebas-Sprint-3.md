@@ -104,5 +104,9 @@ RE02 | [Monkey basado en Jetpack Compose]() | Automatizada, exploración aleator
 RE03 | Firebase Test Lab Prueba Robo con Redmi 6A (API 27) | Automatizada, exploración sistemática | [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-Redmi-6A-%E2%80%90-API-27) | Sin Incidencia
 RE04 | Firebase Test Lab Prueba Robo con LE2121 (API 33) | Automatizada, exploración sistemática | [Evidencia](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-LE2121-%E2%80%90-API-33) | Sin Incidencia
 
+Reporte Firebase Test Lab
+- [LE2121 (API 33)](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-LE2121-%E2%80%90-API-33)
+- [Redmi 6A (API 27)](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Firebase-Test-Lab-Redmi-6A-%E2%80%90-API-27)
+
 ## Pruebas de accesibilidad
 [Reporte de pruebas de accesibilidad](https://github.com/tpambor/MISW4203-Vinilos-App/wiki/Accesibilidad)
