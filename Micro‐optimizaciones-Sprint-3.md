@@ -5,12 +5,15 @@
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/1f614224-f8df-47eb-b374-b1857bd077e6)
 
 
-## Bugs, Code Smells, Vulnerabilities, Security Hotspots
+## Bugs, Code Smells, Vulnerabilidades, Security Hotspots
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/8fa07b45-b01d-43dd-8cfc-8be0c5236d2c)
 
-## Converage
+## Coverage
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/004cb1cc-d517-42de-9360-328e1704732a)
 
  
-## Duplications 
+## Duplicaciones
 ![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1694425/08a405d6-d978-4a01-9e47-2eeddf8a8bda)
+
+## Validaciones formularios
+En relación a los formularios, inicialmente se había tomado la decisión de realizar validaciones en tiempo real, lo que implicaba verificar y aplicar validaciones conforme se detectaban cambios. A pesar de que esta elección mejoraba la experiencia del usuario, se observó que generaba una carga excesiva en dispositivos al trabajar con formularios extensos. Por esta razón, se determinó que, en casos de formularios más extensos, se llevarían a cabo validaciones "one-time", es decir, únicamente en un momento específico. En nuestro contexto, estas validaciones se ejecutan al hacer clic en el botón "Agregar".
