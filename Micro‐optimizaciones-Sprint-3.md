@@ -1,5 +1,3 @@
-Poner pull request donde se vea los resultados del sonarqube
-
 [SonarQube](https://sonarcloud.io/project/pull_requests_list?id=tpambor_MISW4203-Vinilos-App)
 
 ## Quality Gate
