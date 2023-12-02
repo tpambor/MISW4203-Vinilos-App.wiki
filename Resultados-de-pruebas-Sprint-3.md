@@ -43,8 +43,11 @@ P036 | Agregar un álbum a un artista - HU15| Un coleccionista pueda Agregar un 
 
 Evidencia
 - [Pixel 3a (API 34)](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/43cdd9cd-a49e-4e77-bf7a-20711821f791)
+- [Samsung SM-G998B (API 33)](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/23de9123-a4e3-495a-9753-32ca2f0bad27)
+- [Pixel 5 (API 29)](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/fc732d2f-7476-4aee-8c54-e0cd2ee0e38e)
+- [5.1" WVGA Emulador (API 24)](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/6bf8a9b5-f9d0-4468-b313-b3b726a0fceb)
 
-Prueba/Dispositivo | Pixel 3a (API 34) | Samsung SM-G998B (API 33) | Pixel 5 (API 29) | 5.1" WVGA (API 24)
+Prueba/Dispositivo | Pixel 3a (API 34) | Samsung SM-G998B (API 33) | Pixel 5 (API 29) | 5.1" WVGA Emulador (API 24)
 -- | -- | -- | -- | -- |
 P001 | Exitoso | Exitoso | Exitoso | Exitoso
 P002 | Exitoso | Exitoso | Exitoso | Exitoso
