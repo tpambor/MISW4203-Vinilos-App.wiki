@@ -1,5 +1,7 @@
-Micro-optimizaciones de Sprint 3
 
+![image](https://github.com/tpambor/MISW4203-Vinilos-App/assets/1379478/abf955d6-75f7-47a4-a69b-7ad6515d4659)
+
+Micro-optimizaciones incluidas en el Sprint 3:
 - [Eliminar imports no utilizados](https://github.com/tpambor/MISW4203-Vinilos-App/pull/155/commits/a23971e90c73dbbe7c3185752f92c816919f1c07)
 - [Reducir complejidad de función (Sonarqube)](https://sonarcloud.io/project/issues?resolutions=FIXED&pullRequest=166&id=tpambor_MISW4203-Vinilos-App&open=AYwWR5ozZ-kpKPz_BV7w) [Solución](https://github.com/tpambor/MISW4203-Vinilos-App/pull/166/commits/bd82f8d52a0d0be01677d2290dde2a31d5dfa640)
 - [Eliminar libreria no utilizada](https://github.com/tpambor/MISW4203-Vinilos-App/pull/181/commits/a75836c8e61b1c2b5d6d7b1276320ced9103ede0)
